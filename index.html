@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09264b">
+  <meta name="description"
+    content="Birriería DON PEPE. Birria exquisita de res y puerco en el Mercado Municipal de Tamazula de Gordiano, Jalisco.">
+  <title>Birriería DON PEPE | Tamazula de Gordiano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .hero-image,
+    .hero-image::before,
+    .hero-image::after {
+      background-image: none !important;
+    }
+
+    .hero-image::before,
+    .hero-image::after {
+      content: none !important;
+    }
+  </style>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="topbar">TRADICIÓN FAMILIAR <span>•</span> BIRRIA EXQUISITA DE RES Y PUERCO <span>•</span> TAMAZULA,
+    JALISCO</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Birriería Don Pepe, inicio">
+      <span class="brand-mark">DP</span>
+      <span class="brand-copy"><strong>BIRRIERÍA <em>DON PEPE</em></strong><small>FAMILIA HERNÁNDEZ
+          GALLEGOS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Inicio</a><a href="#menu">Menú</a><a href="#eventos">Eventos</a><a
+        href="#ubicacion">Ubicación</a>
+    </nav>
+    <button class="cart-trigger" id="openCart">♧ Mi pedido <b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">UNA TRADICIÓN QUE SE COMPARTE</span>
+        <h1>El sabor de<br><i>una buena birria.</i></h1>
+        <p>Birria exquisita de res y puerco, preparada con ese sabor casero que reúne a todos alrededor de la mesa.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Conoce nuestro menú <span>↗</span></a><a
+            class="button button-outline" href="#eventos">Eventos especiales</a></div>
+        <div class="hero-notes"><span>⌖ Mercado Municipal, Tamazula</span><span>✳ Sabor familiar</span></div>
+      </div>
+      <div class="hero-image" style="background: #eaf0f5 !important; background-image: none !important;">
+        <img class="hero-logo" src="assets/logo.png" alt="Logotipo de Birriería DON PEPE"
+          style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:min(72%, 360px); max-height:78%; height:auto; object-fit:contain; z-index:2;">
+        <span class="image-note">TRADICIÓN · SABOR · FAMILIA</span>
+      </div>
+      <a class="scroll-note" href="#menu">↓ &nbsp; DESCUBRE NUESTRO MENÚ</a>
+    </section>
+
+    <div class="quote-strip"><strong>Una mesa siempre sabe mejor cuando se comparte.</strong><span>Gracias por
+        permitirnos ser parte de tus momentos.</span></div>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">HECHO PARA DISFRUTARSE</span>
+          <h2>Algo bueno<br><i>te espera.</i></h2>
+        </div>
+        <p>Elige tus favoritos, arma tu pedido y apártalo directamente con nosotros por WhatsApp.</p>
+      </div>
+      <div class="menu-rule"><span>EL MENÚ DE DON PEPE</span><span>PRECIOS EN MXN</span></div>
+      <div class="products">
+        <article class="product" data-id="taco">
+          <div class="product-image taco"><span>FAVORITO DE LA CASA</span></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Taco</h3><b>$80</b>
+            </div>
+            <p>Birria de res, al estilo de la casa.</p><button class="add-button" data-add="taco">Agregar al pedido
+              <span>＋</span></button>
+          </div>
+        </article>
+        <article class="product" data-id="plato-chico">
+          <div class="product-image plato-chico"><span>PARA DISFRUTAR</span></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Plato chico</h3><b>$110</b>
+            </div>
+            <p>Una porción para disfrutar sin prisa.</p><button class="add-button" data-add="plato-chico">Agregar al
+              pedido <span>＋</span></button>
+          </div>
+        </article>
+        <article class="product" data-id="plato-grande">
+          <div class="product-image plato-grande"><span>PORCIÓN GENEROSA</span></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Plato grande</h3><b>$130</b>
+            </div>
+            <p>Una porción generosa para compartir.</p><button class="add-button" data-add="plato-grande">Agregar al
+              pedido <span>＋</span></button>
+          </div>
+        </article>
+        <article class="product" data-id="frijoles-chicos">
+          <div class="product-image frijoles"><span>EL COMPLEMENTO</span></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Frijoles pequeños</h3><b>$25</b>
+            </div>
+            <p>El complemento clásico para tu birria.</p><button class="add-button" data-add="frijoles-chicos">Agregar
+              al pedido <span>＋</span></button>
+          </div>
+        </article>
+        <article class="product" data-id="frijoles-medio">
+          <div class="product-image frijoles-medio"><span>PARA LLEVAR</span></div>
+          <div class="product-content">
+            <div class="product-title">
+              <h3>Frijoles medio litro</h3><b>$50</b>
+            </div>
+            <p>Para acompañar y disfrutar en casa.</p><button class="add-button" data-add="frijoles-medio">Agregar al
+              pedido <span>＋</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="minimum-banner"><span class="banner-icon">♧</span>
+        <div><strong>¿Lo preparamos para llevar?</strong>
+          <p>Pedidos para llevar a partir de <b>$100 MXN</b>. Agrega tus favoritos y apártalos por WhatsApp.</p>
+        </div><button id="openCart2">Ver mi pedido ↗</button>
+      </div>
+    </section>
+
+    <section class="events-section" id="eventos">
+      <div class="events-image">
+        <div>LOS MOMENTOS IMPORTANTES<strong>SE COMPARTEN<br>ALREDEDOR<br>DE LA MESA.</strong></div>
+      </div>
+      <div class="events-copy"><span class="eyebrow">PARA TUS DÍAS ESPECIALES</span>
+        <h2>Hacemos especial<br>tu evento con una<br><i>buena birria.</i></h2>
+        <p>Una reunión familiar, una celebración o ese día que merece algo especial. Cuéntanos qué estás planeando y
+          preparemos juntos una cotización.</p>
+        <div class="event-tags"><span>✓ Birria</span><span>✓ Frijoles</span><span>✓ Arroz</span><span>✓
+            Tortillas</span><span>✓ Otros complementos</span></div>
+        <a class="button button-light" href="#cotizador">Cotiza tu evento ↗</a>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="cotizador">
+      <div class="quote-intro"><span class="eyebrow">EMPECEMOS A PLANEAR</span>
+        <h2>Cuéntanos qué<br><i>estás celebrando.</i></h2>
+        <p>Completa los detalles y envíanos tu solicitud. Te atenderemos personalmente para revisar opciones,
+          disponibilidad y costos.</p>
+        <div class="promise"><span>✉</span>
+          <div><b>Trato directo y familiar</b><small>Tu solicitud llegará directamente a nuestro WhatsApp.</small></div>
+        </div>
+      </div>
+      <form id="eventForm" class="event-form">
+        <div class="form-heading">01 — TU EVENTO <span>✳</span></div>
+        <label>Tu nombre<input name="name" placeholder="¿Cómo te llamas?"></label>
+        <div class="form-grid"><label>Tipo de evento<input name="type"
+              placeholder="Ej. Reunión familiar"></label><label>Fecha aproximada<input name="date" type="date"></label>
+        </div>
+        <label>Número aproximado de invitados<input name="guests" type="number" min="1" placeholder="Ej. 50"></label>
+        <div class="field-title">¿QUÉ TE GUSTARÍA INCLUIR?</div>
+        <div class="choice-list">
+          <label><input type="checkbox" name="items" value="Birria"><span>Birria</span></label>
+          <label><input type="checkbox" name="items" value="Frijoles"><span>Frijoles</span></label>
+          <label><input type="checkbox" name="items" value="Arroz"><span>Arroz</span></label>
+          <label><input type="checkbox" name="items" value="Tortillas"><span>Tortillas</span></label>
+          <label><input type="checkbox" name="items" value="Complementos adicionales"><span>Otros
+              complementos</span></label>
+        </div>
+        <label>Cuéntanos un poco más<textarea name="notes" rows="3"
+            placeholder="Cantidades, detalles o alguna petición especial..."></textarea></label>
+        <button class="button button-primary form-submit" type="submit">Cotiza por WhatsApp ↗</button>
+        <small class="form-disclaimer">La solicitud no confirma una reservación. Los precios y disponibilidad se
+          acuerdan directamente con el negocio.</small>
+      </form>
+    </section>
+
+    <section class="location-section" id="ubicacion">
+      <div class="location-copy"><span class="eyebrow">AQUÍ NOS ENCUENTRAS</span>
+        <h2>Nos vemos<br><i>en el mercado.</i></h2>
+        <p>Ven a disfrutar el sabor de DON PEPE en el corazón de Tamazula de Gordiano.</p>
+        <div class="address"><span>⌖</span>
+          <div><b>Mercado Municipal</b><small>Tamazula de Gordiano, Jalisco, México</small></div>
+        </div><a class="button button-light"
+          href="https://www.google.com/maps/search/?api=1&query=Mercado+Municipal+Tamazula+de+Gordiano+Jalisco"
+          target="_blank" rel="noopener">Cómo llegar ↗</a>
+      </div>
+      <a class="map-card"
+        href="https://www.google.com/maps/search/?api=1&query=Mercado+Municipal+Tamazula+de+Gordiano+Jalisco"
+        target="_blank" rel="noopener"><span class="map-pin">⌖</span><b>DON PEPE</b><small>Mercado Municipal ·
+          Tamazula</small><em>Abrir mapa ↗</em></a>
+    </section>
+
+    <section class="section social-section">
+      <div><span class="eyebrow">SIGAMOS EN CONTACTO</span>
+        <h2>El sabor también<br><i>se comparte.</i></h2>
+      </div>
+      <div class="social-links">
+        <p>Síguenos en nuestras redes y mantente al tanto de Birriería DON PEPE.</p>
+        <a href="https://www.facebook.com/BirrieriaDonPepe" target="_blank" rel="noopener"><span
+            class="social-icon">f</span><span><b>Facebook</b><small>Birriería DON
+              PEPE</small></span><strong>↗</strong></a>
+        <a href="https://wa.me/523411188602?text=Hola%2C%20Birrier%C3%ADa%20DON%20PEPE.%20Quisiera%20informaci%C3%B3n."
+          target="_blank" rel="noopener"><span class="social-icon">◉</span><span><b>WhatsApp</b><small>341 118
+              8602</small></span><strong>↗</strong></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-main">
+      <div class="footer-brand"><span class="brand-mark">DP</span><span><b>BIRRIERÍA DON PEPE</b><small>FAMILIA
+            HERNÁNDEZ GALLEGOS</small></span></div>
+      <p>Birria exquisita de res y puerco.<br>Tradición que se comparte.</p>
+      <nav><a href="#menu">Menú</a><a href="#eventos">Eventos</a><a href="#ubicacion">Ubicación</a><a
+          href="https://www.facebook.com/BirrieriaDonPepe">Facebook</a></nav>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Birriería DON PEPE · Tamazula de Gordiano, Jalisco.</div>
+  </footer>
+
+  <aside class="creator-bar">
+    <div class="creator-symbol">S<span>/</span></div>
+
+    <div class="creator-name">
+      <small>DISEÑO Y DESARROLLO WEB</small>
+      <b>SHRXK <em>MADE IT</em></b>
+    </div>
+
+    <p>¿Te gustó esta página? Podemos crear la de tu negocio.</p>
+
+    <a href="https://wa.me/523412053867?text=Hola%2C%20me%20interesa%20una%20p%C3%A1gina%20web%20para%20mi%20negocio."
+      target="_blank" rel="noopener">Hablemos ↗</a>
+
+    <div class="creator-social">
+      <a href="https://www.facebook.com/profile.php?id=61595666111683" aria-label="Facebook">f</a>
+
+      <a href="https://www.instagram.com/sharxk.madeit/" aria-label="Instagram">◎</a>
+
+      <a href="https://wa.me/523412053867" target="_blank" rel="noopener" aria-label="WhatsApp">◉</a>
+    </div>
+  </aside>
+  <a class="floating-wa"
+    href="https://wa.me/523411188602?text=Hola%2C%20Birrier%C3%ADa%20DON%20PEPE.%20Quisiera%20informaci%C3%B3n."
+    target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">◉</a>
+
+  <div class="drawer-backdrop" id="cartBackdrop" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer-header">
+        <div><small>DON PEPE · PEDIDOS</small>
+          <h2 id="cartTitle">Tu pedido</h2>
+        </div><button id="closeCart" aria-label="Cerrar carrito">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer" id="cartFooter"></div>
+    </aside>
+  </div>
+</body>
+
+</html>
